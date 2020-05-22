@@ -1,15 +1,16 @@
 Welcome to the resume-Spring wiki!
 
-##  R E S U M E  B U I L D E R  W I T H    S P R I N G   B O O T
+##  RESUME BUILDER WITH SPRING BOOT
+ _A good beginning makes a good end._
+_Louis L’Amour_
 
-```_**A good beginning makes a good end.**_```
-```_**Louis L’Amour**_```
 
-#  I n t r o d u c t i o n.
+
+##  I n t r o d u c t i o n.
 To succeed in any new business, you have to  approach this business responsibly from the very beginning. That is why a good and well-written resume is the key to success in getting a new job. Here we present you a spring-boot based project where a user can easily create a resume . This project is presented as a web application, that makes it accessible to any user , convenient and easy in  using. This application also can be used as a private website by any company.This can really simplify the work of the candidate and the employer during the routine of hiring a new person to work. Data fields that are needed for company only are added, so the company staff will get exactly that information that they need. And for job candidates, there is no need to be stuck with creating a resume.
 
 
-# P R O J E C T     S T R U C T U R E 
+## PROJECT STRUCTURE 
 1.Java 11 - as a core
 
 2.Gradle - an open-source build automation tool that is designed to be flexible enough to build almost any type of software.
@@ -22,35 +23,70 @@ To succeed in any new business, you have to  approach this business responsibly 
 Spring-boot-starter-validation - checking whether the input is valid 
 Jspdf - for generating a pdf document from any html page
 
-# S t a r t i n g   t h e   a p p 
+
+_project structure_
+
+![project structure](https://i.imgur.com/S8wANwV.png);
+
+_JS  module dependencies diagram_
+
+![js structure](https://i.imgur.com/rjMy1Lc.png);
+
+# Starting the app 
 After starting the application spring boot returns us the first page - addUser.html
 
+![addUser](https://i.imgur.com/xrxt0yp.png);
 
-# W e b s i t e    i n t e r f a c e  ( f i r s t   p a g e )
+
+# Website interface(first page)
 When a user first visits the  site he will be able to meet such a form where he can put all necessary data for creating a cv.
 Form divided into three main parts :
 1. Basic (personal) information 
-2. Contacts
+2. Skills
 3. Professional experience
 
+![1 part](https://i.imgur.com/24yNvO2.png);![2 part](https://i.imgur.com/8mQJZY8.png);
+
+_Job role part gives us several options to choose a work user can apply for._
+
+![jobs](https://i.imgur.com/PCNKOXW.png);
+
+
+
 To keep this data in memory for the next page all posted information is handled in a form:
+![form](https://i.imgur.com/qJYxCi6.png);
 
 # V a l i d a t i o n
 Users can not put any data to each of the fields. Each field should be completed with the exact appropriate information. In case something was added in a not correct way  spring validation will do its job.If the checking task will find any errors it will not let to go to the second page.
 
-# W e b s i t e   i n t e r f a c e  ( s e c o n d   p a g e )
+![validation_method](https://i.imgur.com/PNUjYuD.png);
 
-In the case of successfully putting all data and after clicking the submit button the user will be able to see his resume with structured information.
+_In the website it looks like in the images below:_
 
-After clicking the CV in PDF button the user will be able to see the message as below:
+![valid in web page](https://i.imgur.com/vuOodTt.png);
 
-After clicking the CV in PDF button the user will be able to see the message as below:
+_Only valid data can be added:_
+
+![number](https://i.imgur.com/SUNAnoZ.png);
+
+# Website interface(second page)
+
+In the case of successfully putting all data and after clicking the submit button the user will be able to see his resume with structured information:
+
+![resume_html](https://i.imgur.com/aixPgxB.png);
+
+_After clicking the CV in PDF button the user will be able to see the message as below:_
+![ready to download](https://i.imgur.com/5BFJUUp.png);
 
 That message informs us that generating the user's cv was successful.
 
-_That job is done because of using several js scrips and jQuery function:_
 
-# L e t’ s   v i e w    t h e   r e s u l t !
+
+_That job is done because of using several js scripts and jQuery function:_
+![js](https://i.imgur.com/qOUgGRl.png);
+
+# Let’s view the result!
+![ready](https://i.imgur.com/dsN4veu.png);
 
 During the cv generation “CV in PDF” button transforms to something like a firm sign (each company has own logo, like adidas or nike, so let us also have it =D)
 
